@@ -1,8 +1,16 @@
 # FEA Agent for Gmsh and CalculiX
 
+<a href="https://engineeringdownloads.com/">
+  <img src="assets/engineering-downloads-logo.png" alt="Engineering Downloads logo" width="100">
+</a>
+
+[EngineeringDownloads.com](https://engineeringdownloads.com/)
+
 Run a 3D cantilever mesh study from your terminal or ask Codex or Claude Code to run it and explain the results. Gmsh builds the mesh, CalculiX solves the model, and Python checks clamp reactions and compares tip displacement with beam theory.
 
-**Need FEA automation for your own models?** [Explore the FEA Agent at Engineering Downloads](https://engineeringdownloads.com/product/fea-agent/).
+Engineering Downloads develops engineer-reviewed FEA agent workflows for academic research groups and industrial engineering teams. We build around the CAE tools you already use and the engineering checks your team needs. If you have a simulation workflow you'd like to automate, get in touch to discuss it.
+
+[Explore the FEA Agent](https://engineeringdownloads.com/product/fea-agent/) · [Contact us about your workflow](https://engineeringdownloads.com/product/fea-agent/#start)
 
 ![CalculiX cantilever mesh convergence against beam theory](examples/convergence.png)
 
@@ -29,7 +37,7 @@ Open the repository folder in **Codex** or start **Claude Code** from that folde
 
 > Run the cantilever at three mesh levels. Report the finest tip displacement, how much it changed from the previous mesh, and whether the clamp reactions balance. Show me the CSV and plot.
 
-The repository instructions tell the assistant which commands to run and what to read. Python and CalculiX run in the assistant's execution environment. A cloud session needs its own Python dependencies and CalculiX installation. The same terminal command works without an assistant, and the repository needs no separate API key or MCP server.
+The repository instructions tell the assistant which terminal commands to run and which results to read. Python and CalculiX run in the assistant's execution environment. A cloud session needs its own Python dependencies and CalculiX installation. The repository ships a Python command and workspace instructions. There is no bundled Model Context Protocol (MCP) server or separate API key.
 
 ## Model and outputs
 
